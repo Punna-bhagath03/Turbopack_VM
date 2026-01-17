@@ -2,7 +2,7 @@
   "name": "db",
   "module": "index.ts",
   "type": "module",
-   "exports": {
+  "exports": {
     "./client": "./index.ts"
   },
   "private": true,
@@ -14,9 +14,8 @@
     "typescript": "^5"
   },
   "dependencies": {
-    "@prisma/client": "^7.2.0",
+    "@prisma/client": "6",
     "dotenv": "^17.2.3",
-    "prisma": "^7.2.0"
+    "prisma": "6"
   }
- 
 }
